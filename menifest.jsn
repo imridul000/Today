@@ -1,0 +1,21 @@
+
+{
+  "name": "NewsPulse - Daily News",
+  "short_name": "NewsPulse",
+  "description": "Your personal news and trending updates app",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f6fa",
+  "theme_color": "#12243a",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
