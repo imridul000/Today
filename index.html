@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#12243a">
+  <meta name="description" content="NewsPulse - Your daily news dashboard">
+  <link rel="manifest" href="manifest.json">
+  <title>NewsPulse - Daily News</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <span class="pulse">●</span>
+    <div>
+      <h1>NewsPulse</h1>
+      <p>Your daily news dashboard</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="welcome">
+    <p class="eyebrow">STAY INFORMED</p>
+    <h2>What's happening today?</h2>
+    <p>Local news, national updates and viral trends.</p>
+  </section>
+
+  <div class="searchrow">
+    <input id="search" type="search"
+      placeholder="Search news..." aria-label="Search news">
+    <button onclick="searchNews()">Search</button>
+  </div>
+
+  <nav>
+    <button class="active" onclick="showNews('local',this)">Local</button>
+    <button onclick="showNews('westbengal',this)">West Bengal</button>
+    <button onclick="showNews('india',this)">India</button>
+    <button onclick="showNews('world',this)">World</button>
+    <button onclick="showNews('education',this)">Education</button>
+    <button onclick="showNews('technology',this)">Technology</button>
+    <button onclick="showNews('viral',this)">Viral</button>
+  </nav>
+
+  <section class="sectionhead">
+    <h2 id="heading">Local News</h2>
+  </section>
+
+  <div id="cards" class="cards"></div>
+
+  <p class="tip">
+    NewsPulse helps you discover publicly available news and trends.
+    Private Facebook posts may require login.
+  </p>
+</main>
+
+<footer>NewsPulse · Your daily news companion</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
